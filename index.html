@@ -3,28 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="ESARDEF Vocational Training Center in Limbe, Cameroon. Practical training in computer maintenance, web design, secretarial administration, and catering. Build your career today.">
+    <meta name="description" content="ESARDEF Vocational Training Center in Limbe, Cameroon. Practical training in computer maintenance, web design, secretarial administration and catering.">
     <meta name="keywords" content="vocational training Limbe, computer maintenance, web design, catering, secretarial administration, career training, Cameroon">
     <meta name="author" content="ESARDEF VTC Limbe">
     <meta name="theme-color" content="#0f2347">
-    
-    <!-- Open Graph -->
+
     <meta property="og:title" content="ESARDEF VTC Limbe | Build Your Professional Future">
-    <meta property="og:description" content="Enroll in practical vocational programs. Computer maintenance, web design, catering, secretarial administration. Training starts October 6, 2026.">
+    <meta property="og:description" content="Enroll in practical vocational programs in Limbe, Cameroon.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://esardefvtc.com">
     <meta property="og:image" content="https://esardefvtc.com/LOGO.jpg">
     <meta property="og:site_name" content="ESARDEF VTC">
-    
-    <!-- Twitter Card -->
+
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="ESARDEF VTC | Vocational Training in Limbe">
-    <meta name="twitter:description" content="Practical skills for your career. Computer maintenance, web design, catering & administration training. Apply now.">
+    <meta name="twitter:description" content="Practical skills for your career.">
     <meta name="twitter:image" content="https://esardefvtc.com/LOGO.jpg">
-    
-    <!-- Structured Data -->
+
+    <title>ESARDEF VTC Limbe | Vocational Training in Limbe, Cameroon</title>
+    <link rel="canonical" href="https://esardefvtc.com">
+    <link rel="stylesheet" href="style.css">
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -33,7 +32,7 @@
       "alternateName": "ESARDEF Computer and Catering Vocational Training Center",
       "url": "https://esardefvtc.com",
       "logo": "https://esardefvtc.com/LOGO.jpg",
-      "description": "Vocational training center offering practical skills in computer maintenance, web design, catering, and secretarial administration",
+      "description": "Vocational training center offering practical skills in computer maintenance, web design, catering and secretarial administration.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Mile One",
@@ -41,47 +40,34 @@
         "addressRegion": "South West Region",
         "addressCountry": "CM"
       },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "Admissions",
-        "telephone": "+237-679-952-732",
-        "email": "esardef@gmail.com"
-      },
-      "sameAs": ["https://web.facebook.com/ESARDEF"],
-      "foundingDate": "2020",
-      "areaServed": "Limbe, Cameroon"
+      "telephone": "+237679952732",
+      "email": "esardef@gmail.com",
+      "sameAs": ["https://web.facebook.com/ESARDEF"]
     }
     </script>
-
-    <title>ESARDEF VTC Limbe | Vocational Training in Computer & Catering Skills</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="canonical" href="https://esardefvtc.com">
 </head>
 
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
-<!-- ================= TOP BAR ================= -->
 <div class="top-bar">
     <div class="container top-content">
-        <a href="tel:+237679952732" aria-label="Call us">📞 +237 679 952 732</a>
-        <a href="mailto:esardef@gmail.com" aria-label="Email us">✉ esardef@gmail.com</a>
+        <a href="tel:+237679952732" aria-label="Call ESARDEF VTC">📞 +237 679 952 732</a>
+        <a href="mailto:esardef@gmail.com" aria-label="Email ESARDEF VTC">✉ esardef@gmail.com</a>
     </div>
 </div>
 
-<!-- ================= NAVIGATION ================= -->
-<header>
+<header class="site-header">
     <div class="container nav-container">
         <a href="#home" class="logo" aria-label="ESARDEF VTC home">
-            <img src="LOGO.jpg" alt="ESARDEF VTC Logo">
-            <div>
+            <img src="LOGO.jpg" alt="ESARDEF VTC logo" width="52" height="52">
+            <span>
                 <strong>ESARDEF VTC LIMBE</strong>
                 <small>Building a Sustainable Society</small>
-            </div>
+            </span>
         </a>
 
-        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-            ☰
-        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-controls="navMenu" aria-expanded="false">☰</button>
 
         <nav id="navMenu" aria-label="Main navigation">
             <a href="#home">Home</a>
@@ -89,399 +75,159 @@
             <a href="#programs">Programs</a>
             <a href="#facilities">Facilities</a>
             <a href="#gallery">Gallery</a>
-            <a href="#application">Apply Online</a>
+            <a href="#application" class="nav-cta">Apply Online</a>
             <a href="#contact">Contact</a>
         </nav>
     </div>
 </header>
 
-<!-- ================= HERO ================= -->
-<section class="hero" id="home" aria-label="Hero section">
+<main id="main-content">
+<section class="hero" id="home" aria-labelledby="hero-title">
     <div class="container hero-content">
-        <span class="tag">ESARDEF COMPUTER &amp; CATERING VOCATIONAL TRAINING CENTER</span>
-
-        <h1>
-            Build Your Future With
-            <span>Practical Skills</span>
-        </h1>
-
-        <p>
-            Welcome to ESARDEF Vocational Training Center, Limbe — where learners 
-            are empowered with practical skills for employment, entrepreneurship 
-            and sustainable development.
-        </p>
-
+        <span class="eyebrow">ESARDEF Computer &amp; Catering Vocational Training Center</span>
+        <h1 id="hero-title">Build Your Future With <span>Practical Skills</span></h1>
+        <p>Gain hands-on skills for employment, entrepreneurship and sustainable development in Limbe, Cameroon.</p>
         <div class="hero-buttons">
-            <a href="#application" class="btn primary">Apply Online</a>
-            <a href="#programs" class="btn secondary">Explore Programs</a>
+            <a href="#application" class="btn btn-primary">Apply Online</a>
+            <a href="#programs" class="btn btn-secondary">Explore Programs</a>
         </div>
 
-        <div class="stats">
-            <div>
-                <strong>8+</strong>
-                <span>Career Programs</span>
-            </div>
-            <div>
-                <strong>100%</strong>
-                <span>Practical Training</span>
-            </div>
-            <div>
-                <strong>NEW ADMISSION INTAKE  is<br>for
-                    Secretarial Administration <br> and Catering is ONGOING <br>Training begins:<br>April, 2027</strong>
-            </div>
-                    
-             <div>
-                <strong>ADMISSION and TRAINING FOR<br> WEB DESIGN AND COMPUTER MAINTENANCE<BR> IS ONGOING
-                   </strong>
-                 <a href="#application">Apply Online</a>
-            </div>
+        <div class="hero-stats" aria-label="Training highlights">
+            <article><strong>8+</strong><span>Career programs</span></article>
+            <article><strong>100%</strong><span>Practical training</span></article>
+            <article><strong>April 2027</strong><span>Next intake — Secretariat &amp; Catering</span></article>
+            <article><strong>Ongoing</strong><span>Web Design &amp; Computer Maintenance</span></article>
         </div>
     </div>
 </section>
 
-<!-- ================= WELCOME ================= -->
-<section class="welcome" aria-label="Welcome section">
-    <div class="container center">
-        <span class="tag blue">WELCOME TO ESARDEF VTC</span>
-
-        <h2>
-            Building Skills.
-            <span>Building a Sustainable Society.</span>
-        </h2>
-
-        <p>
-            Learn practical skills, gain confidence and prepare yourself for the modern world of work.
-        </p>
+<section class="welcome" aria-labelledby="welcome-title">
+    <div class="container section-heading">
+        <span class="eyebrow eyebrow-blue">Welcome to ESARDEF VTC</span>
+        <h2 id="welcome-title">Building Skills. <span>Building a Sustainable Society.</span></h2>
+        <p>Practical learning that builds confidence and prepares you for the modern world of work.</p>
     </div>
 </section>
 
-<!-- ================= ABOUT ================= -->
-<section class="section" id="about" aria-label="About section">
-    <div class="container two-columns">
+<section class="section" id="about" aria-labelledby="about-title">
+    <div class="container about-grid">
         <div class="about-image">
-            <img src="adv.png" alt="ESARDEF vocational training classroom with students learning practical skills">
-
-            <div class="image-badge">
-                <strong>Practical</strong>
-                <span>Learning Experience</span>
-            </div>
+            <img src="adv.png" alt="ESARDEF students participating in practical vocational training" loading="lazy" width="800" height="520">
+            <div class="image-badge"><strong>Practical</strong><span>Learning experience</span></div>
         </div>
-
-        <div class="about-text">
-            <span class="tag blue">WHO WE ARE</span>
-
-            <h2>
-                Empowering People Through
-                <span>Practical Education</span>
-            </h2>
-
-            <p>
-                ESARDEF is committed to providing practical vocational education and skills that prepare learners for the modern world of work.
-            </p>
-
-            <p>
-                Our training combines classroom knowledge with hands-on practical experience, helping students develop valuable technical and entrepreneurial skills.
-            </p>
-
-            <div class="features">
-                <div>Practical skills training</div>
-                <div>Modern learning environment</div>
-                <div>Career and entrepreneurship preparation</div>
-                <div>Skills for sustainable development</div>
-            </div>
-
-            <a href="#application" class="btn primary">Start Your Journey</a>
+        <div class="about-copy">
+            <span class="eyebrow eyebrow-blue">Who We Are</span>
+            <h2 id="about-title">Empowering People Through <span>Practical Education</span></h2>
+            <p>ESARDEF combines classroom knowledge with hands-on practical experience to help learners develop valuable technical and entrepreneurial skills.</p>
+            <ul class="feature-list">
+                <li>Practical skills training</li>
+                <li>Modern learning environment</li>
+                <li>Career and entrepreneurship preparation</li>
+                <li>Skills for sustainable development</li>
+            </ul>
+            <a href="#application" class="btn btn-primary">Start Your Journey</a>
         </div>
     </div>
 </section>
 
-<!-- ================= PROGRAMS ================= -->
-<section class="section programs" id="programs" aria-label="Programs section">
+<section class="section programs" id="programs" aria-labelledby="programs-title">
     <div class="container">
-        <div class="section-title">
-            <span class="tag blue">OUR TRAINING PROGRAMS</span>
-
-            <h2>
-                Choose Your
-                <span>Career Path</span>
-            </h2>
-
-            <p>
-                Develop practical skills through our vocational training programs.
-            </p>
+        <div class="section-heading">
+            <span class="eyebrow eyebrow-blue">Our Training Programs</span>
+            <h2 id="programs-title">Choose Your <span>Career Path</span></h2>
+            <p>Develop market-ready skills through structured, hands-on vocational training.</p>
         </div>
 
         <div class="program-grid">
-            <article class="program-card">
-                <div class="program-icon" aria-hidden="true">📋</div>
-                <span class="duration">6 MONTHS</span>
-                <h3>Secretarial Administration</h3>
-                <p>Develop professional administrative, communication, office and organizational skills.</p>
-                <a href="#application" onclick="selectProgram('Secretarial Administration')">Apply Now</a>
-            </article>
-
-            <article class="program-card">
-                <div class="program-icon" aria-hidden="true">💻</div>
-                <span class="duration">9 MONTHS</span>
-                <h3>Web Design Development</h3>
-                <p>Learn how to create modern websites and web applications using current development technologies.</p>
-                <a href="#application" onclick="selectProgram('Web Design Development')">Apply Now</a>
-            </article>
-
-            <article class="program-card">
-                <div class="program-icon" aria-hidden="true">🖥️</div>
-                <span class="duration">9 MONTHS</span>
-                <h3>Computer Maintenance</h3>
-                <p>Learn computer hardware, software installation, troubleshooting, maintenance and repair.</p>
-                <a href="#application" onclick="selectProgram('Computer Maintenance')">Apply Now</a>
-            </article>
-
-            <article class="program-card">
-                <div class="program-icon" aria-hidden="true">🍳</div>
-                <span class="duration">6 MONTHS</span>
-                <h3>Catering</h3>
-                <p>Develop practical culinary, food preparation, kitchen management and catering skills.</p>
-                <a href="#application" onclick="selectProgram('Catering')">Apply Now</a>
-            </article>
-
-            <article class="program-card">
-                <div class="program-icon" aria-hidden="true">📋🍳</div>
-                <span class="duration">6 MONTHS</span>
-                <h3>Secretarial Administration + Catering</h3>
-                <p>Combine administrative and catering skills for broader employment and entrepreneurial opportunities.</p>
-                <a href="#application" onclick="selectProgram('Secretarial Administration + Catering')">Apply Now</a>
-            </article>
-
-            <article class="program-card">
-                <div class="program-icon" aria-hidden="true">🖥️🌐</div>
-                <span class="duration">10 MONTHS</span>
-                <h3>Computer Maintenance + Web Design</h3>
-                <p>Combine computer hardware and software maintenance with modern web development skills.</p>
-                <a href="#application" onclick="selectProgram('Computer Maintenance + Web Design')">Apply Now</a>
-            </article>
-
-            <article class="program-card">
-                <div class="program-icon" aria-hidden="true">📋🌐</div>
-                <span class="duration">10 MONTHS</span>
-                <h3>Secretarial Administration + Web Design</h3>
-                <p>Gain both professional office administration and digital web development skills.</p>
-                <a href="#application" onclick="selectProgram('Secretarial Administration + Web Design')">Apply Now</a>
-            </article>
-
-            <article class="program-card featured">
-                <div class="program-icon" aria-hidden="true">⭐</div>
-                <span class="duration">10 MONTHS</span>
-                <h3>Comprehensive Multi-Skill Program</h3>
-                <p>Secretarial Administration + Catering + Web Design + Computer Maintenance.</p>
-                <a href="#application" onclick="selectProgram('Comprehensive Multi-Skill Program')">Apply Now</a>
-            </article>
+            <article class="program-card"><div class="program-icon" aria-hidden="true">📋</div><span class="duration">6 months</span><h3>Secretarial Administration</h3><p>Professional administration, communication, office and organizational skills.</p><button type="button" class="text-link" data-program="Secretarial Administration">Apply Now</button></article>
+            <article class="program-card"><div class="program-icon" aria-hidden="true">💻</div><span class="duration">9 months</span><h3>Web Design Development</h3><p>Create modern, responsive websites and web applications.</p><button type="button" class="text-link" data-program="Web Design Development">Apply Now</button></article>
+            <article class="program-card"><div class="program-icon" aria-hidden="true">🖥️</div><span class="duration">9 months</span><h3>Computer Maintenance</h3><p>Hardware, software installation, troubleshooting, maintenance and repair.</p><button type="button" class="text-link" data-program="Computer Maintenance">Apply Now</button></article>
+            <article class="program-card"><div class="program-icon" aria-hidden="true">🍳</div><span class="duration">6 months</span><h3>Catering</h3><p>Food preparation, culinary techniques, kitchen and catering management.</p><button type="button" class="text-link" data-program="Catering">Apply Now</button></article>
+            <article class="program-card"><div class="program-icon" aria-hidden="true">📋🍳</div><span class="duration">6 months</span><h3>Secretarial Administration + Catering</h3><p>Administration and catering skills for employment and entrepreneurship.</p><button type="button" class="text-link" data-program="Secretarial Administration + Catering">Apply Now</button></article>
+            <article class="program-card"><div class="program-icon" aria-hidden="true">🖥️🌐</div><span class="duration">10 months</span><h3>Computer Maintenance + Web Design</h3><p>Computer hardware and maintenance skills combined with web development.</p><button type="button" class="text-link" data-program="Computer Maintenance + Web Design">Apply Now</button></article>
+            <article class="program-card"><div class="program-icon" aria-hidden="true">📋🌐</div><span class="duration">10 months</span><h3>Secretarial Administration + Web Design</h3><p>Professional office administration combined with digital web skills.</p><button type="button" class="text-link" data-program="Secretarial Administration + Web Design">Apply Now</button></article>
+            <article class="program-card featured"><div class="program-icon" aria-hidden="true">⭐</div><span class="duration">10 months</span><h3>Comprehensive Multi-Skill Program</h3><p>Secretarial Administration, Catering, Web Design and Computer Maintenance.</p><button type="button" class="text-link" data-program="Comprehensive Multi-Skill Program">Apply Now</button></article>
         </div>
     </div>
 </section>
 
-<!-- ================= FACILITIES ================= -->
-<section class="section" id="facilities" aria-label="Facilities section">
+<section class="section" id="facilities" aria-labelledby="facilities-title">
     <div class="container">
-        <div class="section-title center">
-            <span class="tag blue">OUR FACILITIES</span>
-            <h2>Learn in a <span>Practical Environment</span></h2>
-        </div>
-
+        <div class="section-heading"><span class="eyebrow eyebrow-blue">Our Facilities</span><h2 id="facilities-title">Learn in a <span>Practical Environment</span></h2></div>
         <div class="facility-grid">
-            <article class="facility-card">
-                <img src="computer.jpg" alt="Well-equipped computer lab for technical training at ESARDEF">
-                <div>
-                    <h3>Well Equipped Computer Lab</h3>
-                    <p>A practical learning environment for computer maintenance, graphic design, web development and digital skills training.</p>
-                </div>
-            </article>
-
-            <article class="facility-card">
-                <img src="KITC.png" alt="Modern kitchen facility for catering training at ESARDEF">
-                <div>
-                    <h3>Modern Kitchen</h3>
-                    <p>A practical kitchen environment where catering students develop professional food preparation and kitchen management skills.</p>
-                </div>
-            </article>
+            <article class="facility-card"><img src="computer.jpg" alt="ESARDEF computer laboratory" loading="lazy" width="600" height="260"><div><h3>Well-Equipped Computer Lab</h3><p>Hands-on practice in maintenance, web development and digital skills.</p></div></article>
+            <article class="facility-card"><img src="KITC.png" alt="ESARDEF catering kitchen" loading="lazy" width="600" height="260"><div><h3>Modern Kitchen</h3><p>Professional food preparation, catering and kitchen management practice.</p></div></article>
         </div>
     </div>
 </section>
 
-<!-- ================= GALLERY ================= -->
-<section class="section gallery" id="gallery" aria-label="Gallery section">
+<section class="section gallery" id="gallery" aria-labelledby="gallery-title">
     <div class="container">
-        <div class="section-title center">
-            <span class="tag blue">ESARDEF GALLERY</span>
-            <h2>Life at <span>ESARDEF VTC</span></h2>
-        </div>
-
+        <div class="section-heading"><span class="eyebrow eyebrow-blue">ESARDEF Gallery</span><h2 id="gallery-title">Life at <span>ESARDEF VTC</span></h2></div>
         <div class="gallery-grid">
-            <img src="catstudent.png" alt="Catering students working in the kitchen">
-            <img src="comp.jpg" alt="Students receiving computer training">
-            <img src="cake.jpg" alt="Practical cake preparation training">
-            <img src="pract.jpg" alt="Students engaged in practical training sessions">
-            <img src="school.jpg" alt="ESARDEF VTC school building">
-            <img src="grad.jpg" alt="ESARDEF VTC graduation ceremony">
+            <img src="catstudent.png" alt="Catering students working in the kitchen" loading="lazy" width="400" height="235">
+            <img src="comp.jpg" alt="Students receiving computer training" loading="lazy" width="400" height="235">
+            <img src="cake.jpg" alt="Practical cake preparation training" loading="lazy" width="400" height="235">
+            <img src="pract.jpg" alt="Students engaged in practical training" loading="lazy" width="400" height="235">
+            <img src="school.jpg" alt="ESARDEF VTC school building" loading="lazy" width="400" height="235">
+            <img src="grad.jpg" alt="ESARDEF VTC graduation ceremony" loading="lazy" width="400" height="235">
         </div>
     </div>
 </section>
 
-<!-- ================= APPLICATION ================= -->
-<section class="section application" id="application" aria-label="Application section">
+<section class="section application" id="application" aria-labelledby="application-title">
     <div class="container application-grid">
-        <div class="application-info">
-            <span class="tag">ONLINE APPLICATION</span>
-            <h2>Start Your <span>Journey Today</span></h2>
+        <div class="application-copy">
+            <span class="eyebrow">Online Application</span>
+            <h2 id="application-title">Start Your <span>Journey Today</span></h2>
             <p>Complete the form and submit your application directly through WhatsApp.</p>
-
-            <div class="steps">
-                <div>
-                    <strong>01</strong>
-                    <p><strong>Fast WhatsApp Application</strong><br>Your application details will be prepared automatically.</p>
-                </div>
-
-                <div>
-                    <strong>02</strong>
-                    <p><strong>Choose Your Program</strong><br>Select the vocational program that matches your career goals.</p>
-                </div>
-
-                <div>
-                    <strong>03</strong>
-                    <p><strong>Get Started</strong><br>ESARDEF will receive your application and guide you through the next steps.</p>
-                </div>
-            </div>
+            <ol class="application-steps"><li><strong>01</strong><div><b>Complete the form</b><span>Enter your details and preferred program.</span></div></li><li><strong>02</strong><div><b>Submit by WhatsApp</b><span>Your details will be prepared automatically.</span></div></li><li><strong>03</strong><div><b>Get guidance</b><span>ESARDEF will respond with the next steps.</span></div></li></ol>
         </div>
 
         <form id="applicationForm" class="application-form" novalidate>
             <h3>Application Form</h3>
-
-            <label>
-                <span>Full Name *</span>
-                <input type="text" id="name" required placeholder="Enter your full name" maxlength="80" aria-required="true">
-            </label>
-
-            <label>
-                <span>Phone Number *</span>
-                <input type="tel" id="phone" required placeholder="e.g. 679 000 000" maxlength="30" aria-required="true">
-            </label>
-
-            <label>
-                <span>Gender</span>
-                <select id="gender">
-                    <option value="">Select gender</option>
-                    <option value="Male">Male</option>
-                    <option value="Female">Female</option>
-                </select>
-            </label>
-
-            <label>
-                <span>Program *</span>
-                <select id="program" required aria-required="true">
-                    <option value="">Select a program</option>
-                    <option>Secretarial Administration</option>
-                    <option>Web Design Development</option>
-                    <option>Computer Maintenance</option>
-                    <option>Catering</option>
-                    <option>Secretarial Administration + Catering</option>
-                    <option>Computer Maintenance + Web Design</option>
-                    <option>Secretarial Administration + Web Design</option>
-                    <option>Comprehensive Multi-Skill Program</option>
-                </select>
-            </label>
-
-            <label>
-                <span>Additional Message</span>
-                <textarea id="message" rows="4" placeholder="Optional message" maxlength="500"></textarea>
-            </label>
-
-            <button type="submit" class="whatsapp-btn">💬 Submit Application via WhatsApp</button>
+            <div id="formStatus" class="form-status" role="alert" aria-live="polite"></div>
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required maxlength="80" autocomplete="name" placeholder="Enter your full name">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required maxlength="30" autocomplete="tel" placeholder="e.g. 679 000 000">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender"><option value="">Select gender</option><option value="Male">Male</option><option value="Female">Female</option></select>
+            <label for="program">Program *</label>
+            <select id="program" name="program" required><option value="">Select a program</option><option>Secretarial Administration</option><option>Web Design Development</option><option>Computer Maintenance</option><option>Catering</option><option>Secretarial Administration + Catering</option><option>Computer Maintenance + Web Design</option><option>Secretarial Administration + Web Design</option><option>Comprehensive Multi-Skill Program</option></select>
+            <label for="message">Additional Message</label>
+            <textarea id="message" name="message" rows="4" maxlength="500" placeholder="Optional message"></textarea>
+            <button type="submit" class="whatsapp-btn">Submit Application via WhatsApp</button>
             <small>Your information will be prepared for WhatsApp submission.</small>
         </form>
     </div>
 </section>
 
-<!-- ================= CTA ================= -->
-<section class="cta" aria-label="Call to action section">
-    <div class="container cta-content">
-        <div>
-            <span>READY TO BUILD YOUR FUTURE?</span>
-            <h2>Turn Your Potential Into Practical Skills.</h2>
-        </div>
-        <a href="#application" class="btn secondary">Apply Now</a>
-    </div>
-</section>
+<section class="cta" aria-labelledby="cta-title"><div class="container cta-content"><div><span>Ready to build your future?</span><h2 id="cta-title">Turn Your Potential Into Practical Skills.</h2></div><a href="#application" class="btn btn-secondary">Apply Now</a></div></section>
 
-<!-- ================= CONTACT ================= -->
-<section class="section" id="contact" aria-label="Contact section">
+<section class="section" id="contact" aria-labelledby="contact-title">
     <div class="container">
-        <div class="section-title center">
-            <span class="tag blue">GET IN TOUCH</span>
-            <h2>Contact <span>ESARDEF VTC</span></h2>
-        </div>
-
+        <div class="section-heading"><span class="eyebrow eyebrow-blue">Get in Touch</span><h2 id="contact-title">Contact <span>ESARDEF VTC</span></h2></div>
         <div class="contact-grid">
-            <article class="contact-card">
-                <div class="contact-icon" aria-hidden="true">📞</div>
-                <h3>Call Us</h3>
-                <a href="tel:+237679952732">+237 679 952 732</a>
-                <a href="tel:+237651934106">+237 651 934 106</a>
-            </article>
-
-            <article class="contact-card">
-                <div class="contact-icon" aria-hidden="true">💬</div>
-                <h3>WhatsApp</h3>
-                <a href="https://wa.me/237679952732">+237 679 952 732</a>
-                <a href="https://wa.me/237651934106">+237 651 934 106</a>
-            </article>
-
-            <article class="contact-card">
-                <div class="contact-icon" aria-hidden="true">✉️</div>
-                <h3>Email</h3>
-                <a href="mailto:esardef@gmail.com">esardef@gmail.com</a>
-            </article>
-
-            <article class="contact-card">
-                <div class="contact-icon" aria-hidden="true">📍</div>
-                <h3>Location</h3>
-                <p>Mile One, Limbe, Cameroon</p>
-            </article>
+            <article class="contact-card"><div class="contact-icon" aria-hidden="true">📞</div><h3>Call Us</h3><a href="tel:+237679952732">+237 679 952 732</a><a href="tel:+237651934106">+237 651 934 106</a></article>
+            <article class="contact-card"><div class="contact-icon" aria-hidden="true">💬</div><h3>WhatsApp</h3><a href="https://wa.me/237679952732" target="_blank" rel="noopener noreferrer">+237 679 952 732</a><a href="https://wa.me/237651934106" target="_blank" rel="noopener noreferrer">+237 651 934 106</a></article>
+            <article class="contact-card"><div class="contact-icon" aria-hidden="true">✉️</div><h3>Email</h3><a href="mailto:esardef@gmail.com">esardef@gmail.com</a></article>
+            <article class="contact-card"><div class="contact-icon" aria-hidden="true">📍</div><h3>Location</h3><p>Mile One, Limbe, Cameroon</p></article>
         </div>
     </div>
 </section>
+</main>
 
-<!-- ================= FOOTER ================= -->
-<footer aria-label="Footer">
+<footer>
     <div class="container footer-grid">
-        <div>
-            <a href="#home" class="footer-logo" aria-label="ESARDEF VTC home">
-                <img src="LOGO.jpg" alt="ESARDEF VTC Logo">
-                <div>
-                    <strong>ESARDEF VTC</strong>
-                    <small>Building a Sustainable Society</small>
-                </div>
-            </a>
-            <p>ESARDEF Computer and Catering Vocational Training Center, Limbe.</p>
-        </div>
-
-      
-          <div>
-            <h4>Contact</h4>
-            <a href="tel:+237679952732">+237 679 952 732</a>
-            <a href="tel:+237651934106">+237 651 934 106</a>
-            <a href="mailto:esardef@gmail.com">esardef@gmail.com</a>
-            <p>Mile One, Limbe, Cameroon</p>
-            <a href="https://web.facebook.com/ESARDEF" target="_blank" rel="noopener noreferrer">Follow Us on Facebook</a>
-        </div>
+        <div><a href="#home" class="footer-logo"><img src="LOGO.jpg" alt="ESARDEF VTC logo" width="48" height="48"><span><strong>ESARDEF VTC</strong><small>Building a Sustainable Society</small></span></a><p>ESARDEF Computer and Catering Vocational Training Center, Limbe.</p></div>
+        <div><h4>Quick Links</h4><a href="#about">About</a><a href="#programs">Programs</a><a href="#application">Apply Online</a></div>
+        <div><h4>Contact</h4><a href="tel:+237679952732">+237 679 952 732</a><a href="tel:+237651934106">+237 651 934 106</a><a href="mailto:esardef@gmail.com">esardef@gmail.com</a><p>Mile One, Limbe, Cameroon</p><a href="https://web.facebook.com/ESARDEF" target="_blank" rel="noopener noreferrer">Follow Us on Facebook</a></div>
     </div>
-
-    <div class="footer-bottom">
-        <p>&copy; 2026 ESARDEF VTC Limbe. All rights reserved. | Vocational 
-            Training Center in Limbe, Cameroon</p>
-    </div>
+    <div class="footer-bottom"><p>&copy; <span id="currentYear">2026</span> ESARDEF VTC Limbe. All rights reserved.</p></div>
 </footer>
 
 <button id="topBtn" class="top-btn" type="button" aria-label="Back to top">↑</button>
-
 <script src="script.js" defer></script>
 </body>
 </html>
